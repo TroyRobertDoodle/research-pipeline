@@ -25,8 +25,9 @@ nothing here to install or run.
    (for example SQLite, Ollama, `ssh-keygen -Y sign`, git and the GitHub CLI). None of them is required to read or
    adapt the ideas.
 
-**License.** There is no license file. Under [NOTICE.md](NOTICE.md), all rights are reserved by the author unless a
-license is added later. The public repositories referenced in [CREDITS.md](CREDITS.md) keep their own licenses.
+**License.** MIT: free to use, copy, modify and share, including commercially; keep the copyright and license
+notice. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). The public repositories referenced in
+[CREDITS.md](CREDITS.md) keep their own licenses.
 
 ## What the pipeline is
 
